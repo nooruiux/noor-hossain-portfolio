@@ -6,7 +6,7 @@
 3. Confirm the Vercel production deployment for that commit is READY
    (project `prj_1ZWBuia85z3AXkwjh1EvgyMpyrSt`).
 4. End the reply with the commit hash, "pushed", "READY" and the live URL:
-   https://noor-hossain-portfolio-ten.vercel.app
+   https://www.nooruxlab.com
 
 The owner (Noor) has asked for this repeatedly — a task is not done until it is pushed and live.
 
